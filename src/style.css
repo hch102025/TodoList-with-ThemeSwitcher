@@ -1,0 +1,123 @@
+/* --------------------------------- Themes --------------------------------------- */
+
+[theme="light"] {
+	--bg-color: rgb(255, 232, 181);
+	--bg-color-2: rgb(255, 241, 203);
+	--bg-color-3: rgb(255, 246, 220);
+
+	--text-color: rgb(49, 33, 32);
+
+	--button-color: rgb(255, 251, 233);
+	--button-color-hover: rgb(255, 254, 246);
+
+	--border-color: rgb(80, 60, 56);
+}
+
+[theme="dark"] {
+	--bg-color: rgb(20, 19, 19);
+	--bg-color-2: rgb(29, 27, 27);
+	--bg-color-3: rgb(61, 56, 56);
+
+	--text-color: rgb(254, 244, 222);
+
+	--button-color: rgb(45, 42, 42);
+	--button-color-hover: rgb(67, 64, 64);
+
+	--border-color: white;
+}
+
+/* ---------------------------------- MAIN ----------------------------------------*/
+
+body {
+	background-color: var(--bg-color);
+	color: var(--text-color);
+
+	font-family: Arial, Helvetica, sans-serif;
+
+	width: 100svw;
+}
+
+.app {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+
+	text-align: center;
+}
+
+/* --------------------------- Button --------------------------------------- */
+
+button {
+	background-color: var(--button-color);
+	color: var(--text-color);
+
+	border-radius: 5px;
+	border: 1px solid var(--border-color);
+
+	padding: 5px 10px;
+}
+
+button:hover {
+	cursor: pointer;
+
+	background-color: var(--button-color-hover);
+}
+
+/* -------------------------- Form -------------------------------------- */
+
+form {
+	display: flex;
+	gap: 10px;
+}
+
+/* -------------------------- input -------------------------------------- */
+
+input {
+	width: 200px;
+
+	background-color: var(--button-color);
+	color: var(--text-color);
+
+	border: 1px solid var(--border-color);
+	border-radius: 5px;
+
+	padding: 5px 10px;
+}
+
+input[type="checkbox"] {
+	width: 20px;
+	height: 20px;
+}
+
+input[type="checkbox"]:hover,
+select {
+	cursor: pointer;
+}
+
+/* ------------------------------ Select ------------------------------------- */
+
+select {
+	width: 100px;
+
+	padding: 5px;
+
+	border: 1px solid var(--border-color);
+	border-radius: 6px;
+
+	background-color: var(--button-color);
+	color: var(--text-color);
+}
+
+/* ---------------------------- Unordered list --------------------------------- */
+
+ul {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 20px;
+
+	list-style: none;
+
+	margin: 0px;
+	padding: 30px 0px;
+}

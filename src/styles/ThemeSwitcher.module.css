@@ -1,0 +1,20 @@
+.container {
+	margin-top: 10px;
+}
+
+/* ---------------------- HEADING ---------------------------- */
+
+.title {
+	margin: 0px;
+	margin-bottom: 10px;
+
+	border-bottom: 2px solid var(--border-color);
+}
+
+/* ---------------------- BUTTON ------------------------------*/
+
+.button {
+	padding: 10px 20px;
+
+	font-weight: 600;
+}
